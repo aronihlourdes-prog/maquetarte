@@ -1,0 +1,21 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-style:normal;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2) format('woff2')}
+
+:root{--bg:#E9ECF2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1020}}
+:root[data-theme="dark"]{--bg:#0B1020}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;background:var(--bg);font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;color:#101828;-webkit-tap-highlight-color:transparent}
+button{font-family:inherit;cursor:pointer}
+.scr{animation:in .28s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes bar{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.bar{width:4px;height:18px;background:#fff;border-radius:2px;animation:bar .8s ease-in-out infinite}
+.press:active{transform:scale(.97)}
+button:focus-visible{outline:3px solid #9B51E0;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.scr,.bar{animation:none}}
